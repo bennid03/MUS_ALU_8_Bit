@@ -4,7 +4,8 @@ To-Do-Liste MUS-Projekt:
 Schritt 1:
 
 Implementierung von:
-Alle Speicher fertig :)
+AND_5x1
+Steuerwerk
 
 ==================================================================================================
 Schritt 2:
