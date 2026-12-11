@@ -10,8 +10,12 @@ Entity ALU_8_Bit_TOP is
 Port(
 	CLK_50MHz: in std_logic;
 	ALU_CLK: in std_logic;
-	ALU_Daten: in std_logic_vector(7 downto 0);
+	Daten_Eingang: in std_logic_vector(7 downto 0);
+	Daten_Eingang_auf_LED: out std_logic_vector(7 downto 0);
+	async_reset: in std_logic;
 	ALU_Akkumulatorwert: out std_logic_vector(7 downto 0);
+	R1_Registerwert: out std_logic_vector(7 downto 0);
+	R2_Registerwert: out std_logic_vector(7 downto 0);
 	Taster_Auswahl_Operation: in std_logic;
 	Sieben_Segment_5: out std_logic_vector (6 downto 0);
 	Sieben_Segment_4: out std_logic_vector (6 downto 0);
@@ -42,9 +46,12 @@ Begin
 					
 	--In der folgenden Einheit ist die eigentliche ALU implementiert
 	ALU_8_Bit_1: entity work.ALU_8_Bit
-		port map(ALU_CLK, ALU_Daten, Operation, ALU_Akkumulatorwert);
+		port map(ALU_CLK, async_reset, Daten_Eingang, Operation, ALU_Akkumulatorwert, 
+					R1_Registerwert, R2_Registerwert);
+					
+	Daten_Eingang_auf_LED <= Daten_Eingang;
 		
-
+		
 End Arch_ALU_8_Bit_TOP;
 
 

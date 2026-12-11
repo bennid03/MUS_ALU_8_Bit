@@ -78,22 +78,6 @@ set_location_assignment PIN_F21 -to Sieben_Segment_3[0]
 set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
 set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
 set_location_assignment PIN_A7 -to ALU_CLK
-set_location_assignment PIN_A14 -to ALU_Daten[7]
-set_location_assignment PIN_A13 -to ALU_Daten[6]
-set_location_assignment PIN_B12 -to ALU_Daten[5]
-set_location_assignment PIN_A12 -to ALU_Daten[4]
-set_location_assignment PIN_C12 -to ALU_Daten[3]
-set_location_assignment PIN_D12 -to ALU_Daten[2]
-set_location_assignment PIN_C11 -to ALU_Daten[1]
-set_location_assignment PIN_C10 -to ALU_Daten[0]
-set_location_assignment PIN_D14 -to ALU_Akkumulatorwert[7]
-set_location_assignment PIN_E14 -to ALU_Akkumulatorwert[6]
-set_location_assignment PIN_C13 -to ALU_Akkumulatorwert[5]
-set_location_assignment PIN_D13 -to ALU_Akkumulatorwert[4]
-set_location_assignment PIN_B10 -to ALU_Akkumulatorwert[3]
-set_location_assignment PIN_A10 -to ALU_Akkumulatorwert[2]
-set_location_assignment PIN_A9 -to ALU_Akkumulatorwert[1]
-set_location_assignment PIN_A8 -to ALU_Akkumulatorwert[0]
 set_global_assignment -name VHDL_FILE ALU_Komponenten/NOR_8_Bit.vhd
 set_global_assignment -name VHDL_FILE ALU_Komponenten/INV_8_Bit.vhd
 set_global_assignment -name VHDL_FILE andere_Komponenten/binary_to_bcd.vhd
@@ -147,3 +131,20 @@ set_global_assignment -name VHDL_FILE ALU_Komponenten/Speicher_8_Bit_256_Adresse
 set_global_assignment -name VHDL_FILE ALU_Komponenten/AND_5x1.vhd
 set_global_assignment -name VHDL_FILE ALU_Komponenten/Steuerwerk.vhd
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top
+set_location_assignment PIN_A14 -to Daten_Eingang[7]
+set_location_assignment PIN_A13 -to Daten_Eingang[6]
+set_location_assignment PIN_B12 -to Daten_Eingang[5]
+set_location_assignment PIN_A12 -to Daten_Eingang[4]
+set_location_assignment PIN_C12 -to Daten_Eingang[3]
+set_location_assignment PIN_D12 -to Daten_Eingang[2]
+set_location_assignment PIN_C11 -to Daten_Eingang[1]
+set_location_assignment PIN_C10 -to Daten_Eingang[0]
+set_location_assignment PIN_F15 -to async_reset
+set_location_assignment PIN_D14 -to Daten_Eingang_auf_LED[7]
+set_location_assignment PIN_E14 -to Daten_Eingang_auf_LED[6]
+set_location_assignment PIN_C13 -to Daten_Eingang_auf_LED[5]
+set_location_assignment PIN_D13 -to Daten_Eingang_auf_LED[4]
+set_location_assignment PIN_B10 -to Daten_Eingang_auf_LED[3]
+set_location_assignment PIN_A10 -to Daten_Eingang_auf_LED[2]
+set_location_assignment PIN_A9 -to Daten_Eingang_auf_LED[1]
+set_location_assignment PIN_A8 -to Daten_Eingang_auf_LED[0]

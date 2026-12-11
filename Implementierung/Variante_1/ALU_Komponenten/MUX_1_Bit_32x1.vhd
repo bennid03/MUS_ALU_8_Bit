@@ -8,7 +8,7 @@ use ieee.numeric_std.all;
 ----------------------------------------------------------------------------------
 Entity MUX_1_Bit_32x1 is
 Port(
-	s: in std_logic_vector(3 downto 0);
+	s: in std_logic_vector(4 downto 0);
 	D0: in std_logic;
 	D1: in std_logic;
 	D2: in std_logic;
