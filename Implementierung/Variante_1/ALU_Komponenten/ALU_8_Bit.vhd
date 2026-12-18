@@ -173,10 +173,14 @@ begin
 					
 	Akkumulatorwert <= Akkumulatorwert_intern;
 	
-	Speicher_1: entity work.Speicher_8_Bit_16_Adressen
-		port map(Verzoegerungs_Register_Wert(3 downto 0), Akkumulatorwert_intern, async_reset,
-					Steuerwort(0), CLK, Steuerwort(14), Speicher_Datenausgang);
+	--Speicher_1: entity work.Speicher_8_Bit_16_Adressen
+	--	port map(Verzoegerungs_Register_Wert(3 downto 0), Akkumulatorwert_intern, async_reset,
+	--				Steuerwort(0), CLK, Steuerwort(14), Speicher_Datenausgang);
 
+	Speicher_1: entity work.Speicher_8_Bit_256_Adressen
+		port map(Verzoegerungs_Register_Wert, Akkumulatorwert_intern, async_reset,
+					Steuerwort(0), CLK, Steuerwort(14), Speicher_Datenausgang);
+	
 
 
 End Arch_ALU_8_Bit;
