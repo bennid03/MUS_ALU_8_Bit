@@ -37,7 +37,7 @@ Architecture Arch_Auswahl_Operation of Auswahl_Operation is
 	--Beispiel:
 	--OPERATION_MAX_WERT = 20
 	--Es gibt die Operationen 0 bis 20
-	constant OPERATION_MAX_WERT: unsigned(7 downto 0):= to_unsigned(20,8);
+	constant OPERATION_MAX_WERT: unsigned(7 downto 0):= to_unsigned(27,8);
 	
 Begin
 

@@ -112,8 +112,8 @@ begin
 	Addierer_8_Bit_1: entity work.Addierer_8_Bit
 		port map(R1_Ausgang_intern, R2_Ausgang_intern, Addierer_8_Bit_Ausgang, open);
 		
-	--Subtrahierer_8_Bit_1: entity work.Subtrahierer_8_Bit
-	--	port map(R1_Ausgang_intern, R2_Ausgang_intern, Subtrahierer_8_Bit_Ausgang, open);
+	Subtrahierer_8_Bit_1: entity work.Subtrahierer_8_Bit
+		port map(R1_Ausgang_intern, R2_Ausgang_intern, Subtrahierer_8_Bit_Ausgang, open);
 	
 	Multiplizierer_8_Bit_1: entity work.Multiplizierer_8_Bit
 		port map(R1_Ausgang_intern, R2_Ausgang_intern, Multiplizierer_8_Bit_Ausgang);
@@ -124,8 +124,8 @@ begin
 	INC_Akku_1: entity work.Addierer_8_Bit
 		port map(Akkumulatorwert_intern, "00000001", INC_Akku_Ausgang, open);
 		
-	--DEC_8_Bit_1: entity work.Subtrahierer_8_Bit
-	--	port map(Akkumulatorwert_intern, "00000001", DEC_Akku_Ausgang, open);
+	DEC_8_Bit_1: entity work.Subtrahierer_8_Bit
+		port map(Akkumulatorwert_intern, "00000001", DEC_Akku_Ausgang, open);
 	
 	MUX_Akku_Daten: entity work.MUX_8_Bit_32x1
 		port map(  s => Steuerwort(13 downto 9), 

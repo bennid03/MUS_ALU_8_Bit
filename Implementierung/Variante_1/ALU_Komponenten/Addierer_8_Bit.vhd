@@ -52,23 +52,23 @@ Begin
 					Addierer_Komponente_2_Uebertrag);
 					
 	Addierer_Komponente_3: entity work.Addierer_Komponente
-		port map(Addierer_Komponente_1_Uebertrag, Summand_1(3), Summand_2(3), Addierer_Komponente_3_Ergebnis, 
+		port map(Addierer_Komponente_2_Uebertrag, Summand_1(3), Summand_2(3), Addierer_Komponente_3_Ergebnis, 
 					Addierer_Komponente_3_Uebertrag);
 					
 	Addierer_Komponente_4: entity work.Addierer_Komponente
-		port map(Addierer_Komponente_1_Uebertrag, Summand_1(4), Summand_2(4), Addierer_Komponente_4_Ergebnis, 
+		port map(Addierer_Komponente_3_Uebertrag, Summand_1(4), Summand_2(4), Addierer_Komponente_4_Ergebnis, 
 					Addierer_Komponente_4_Uebertrag);
 					
 	Addierer_Komponente_5: entity work.Addierer_Komponente
-		port map(Addierer_Komponente_1_Uebertrag, Summand_1(5), Summand_2(5), Addierer_Komponente_5_Ergebnis, 
+		port map(Addierer_Komponente_4_Uebertrag, Summand_1(5), Summand_2(5), Addierer_Komponente_5_Ergebnis, 
 					Addierer_Komponente_5_Uebertrag);
 					
 	Addierer_Komponente_6: entity work.Addierer_Komponente
-		port map(Addierer_Komponente_1_Uebertrag, Summand_1(6), Summand_2(6), Addierer_Komponente_6_Ergebnis, 
+		port map(Addierer_Komponente_5_Uebertrag, Summand_1(6), Summand_2(6), Addierer_Komponente_6_Ergebnis, 
 					Addierer_Komponente_6_Uebertrag);
 					
 	Addierer_Komponente_7: entity work.Addierer_Komponente
-		port map(Addierer_Komponente_1_Uebertrag, Summand_1(7), Summand_2(7), Addierer_Komponente_7_Ergebnis, 
+		port map(Addierer_Komponente_6_Uebertrag, Summand_1(7), Summand_2(7), Addierer_Komponente_7_Ergebnis, 
 					Addierer_Komponente_7_Uebertrag);
 	
 	
@@ -80,6 +80,8 @@ Begin
 	Summe(5) <= Addierer_Komponente_5_Ergebnis;
 	Summe(6) <= Addierer_Komponente_6_Ergebnis;
 	Summe(7) <= Addierer_Komponente_7_Ergebnis;
+	
+	Uebertrag <= Addierer_Komponente_7_Uebertrag;
 	
 		
 End Arch_Addierer_8_Bit;
